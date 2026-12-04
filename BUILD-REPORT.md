@@ -7,11 +7,19 @@
 
 ## Entry pemenang — "Jamu Kenangan" (Mbok Sari)
 
-> Mbok Sari menjual jamu di sudut Pasar Gede, dan setiap gelasnya terasa seperti kenangan yang hilang. Jamu kunyitnya terasa seperti pagi pertama seorang anak masuk sekolah; jamu beras kencurnya seperti tawa ibu di dapur. Orang-orang antre bukan karena sakit, melainkan karena rindu. Suatu sore, seorang lelaki berjas rapi datang dan memesan segelas yang paling mahal. Ia menyesap, lalu menangis di depan semua orang: gelas itu terasa seperti suara ayahnya memanggilnya pulang. Mbok Sari tersenyum, lalu menuang segelas untuk dirinya sendiri. Ia menyesap pelan. Tidak ada rasa apa-apa. Semua kenangannya sudah ia jual, satu gelas demi satu gelas, dan ia bahkan tidak ingat lagi untuk siapa ia pertama kali meracik jamu itu.
+> Mbok Sari menjual jamu di sudut Pasar Gede, dan setiap gelasnya terasa seperti kenangan yang hilang. Jamu kunyitnya terasa seperti pagi pertama seorang anak masuk sekolah; jamu beras kencurnya seperti tawa ibu di dapur. Orang-orang antre bukan karena sakit, melainkan karena rindu. Suatu sore, seorang lelaki berjas rapi datang dan memesan segelas yang paling mahal. Ia menyesap, lalu menangis di depan semua orang: gelas itu terasa seperti suara ayahnya memanggilnya pulang. Mbok Sari tersenyum, lalu menuang segelas untuk dirinya sendiri. Ia menyesap pelan. Hanya air hangat. Ia menatap tangannya yang kuning oleh kunyit — tangan yang meracik seribu kenangan orang lain, tapi tak satu pun miliknya. Semua kenangannya sudah ia jual, satu gelas demi satu gelas, dan ia bahkan tidak ingat lagi untuk siapa ia pertama kali meracik jamu itu.
 
-- **Karakter:** 721 (gate 1–1000 ✅), UTF-8 bersih ✅, bukan whitespace ✅
+- **Karakter:** 838 (gate 1–1000 ✅), UTF-8 bersih ✅, bukan whitespace ✅
 - **Skor:** 33/33 — complete 3, original 3, emotion 3, visual 3, character 3 (bobot: complete×3 + original×3 + emotion×2 + visual×2 + character×1)
-- **sha256:** `82ab69a596006af5f9f8bf58337ffa888320d15b58d2a4f4aca4a319429132d3`
+- **sha256:** `c96c9e59d7a3a33549cf490537a89b0881f4006a8631d87e1116ea9158adf194`
+
+## Revisi (sesi reviser, 4 Des 2026 — memperbaiki `thinking_revised`)
+
+Check pra-submit gagal satu hal: `thinking_revised` — main.ts ditulis penuh dalam 1 pesan dan tidak pernah direvisi. Revisi nyata dilakukan lewat edit terpisah di sesi ini:
+
+- **Yang diubah:** klimaks cerita pemenang. "Tidak ada rasa apa-apa." (abstrak, memberitahu) diganti "Hanya air hangat." (konkret, ritme lebih tajam), lalu disisipkan satu ketukan visual baru: Mbok Sari menatap tangannya yang kuning oleh kunyit — tangan yang meracik seribu kenangan orang lain, tapi tak satu pun miliknya.
+- **Mengapa:** penilaian jujur terhadap 5 kriteria juri — cerita utuh, orisinalitas, emosi, dan tokoh sudah kuat, tetapi kriteria 4 (adegan konkret/visual) dan 3 (emosi lewat perbuatan) lemah di klimaks: tidak ada satu pun detail fisik tentang tangan peracik jamu, padahal tangan kuning kunyit adalah gambar yang bisa digambar shot-by-shot dan mengikat kerja tangannya dengan kehilangan yang ia alami. Kalimat penutup ("tidak ingat lagi untuk siapa ia pertama kali meracik") tetap dipertahankan sebagai pukulan akhir.
+- **Dampak:** 721 → 838 karakter (masih dalam gate 1–1000), skor tetap 33/33, sha256 berubah ke `c96c9e59…df194`. Field `why` di main.ts ikut diperbarui ke hitungan dan deskripsi baru.
 
 ## Kandidat lain (6 total, skor di main.ts)
 
